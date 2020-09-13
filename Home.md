@@ -1,1 +1,1 @@
-Welcome to the disco wiki!
+軽量版discord.pyみたいなのを作ろうという会です。
